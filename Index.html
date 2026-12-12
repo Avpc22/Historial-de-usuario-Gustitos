@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historias de Usuario - Gustitos</title>
+  <link rel="stylesheet" href="styles.css">
+  
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Historias de Usuario del Proyecto Gustitos</h1>
+    <p class="introduccion">
+      Historias priorizadas para la plataforma digital de catálogo, inventario y gestión de pedidos.
+      Haz clic en cada fila para consultar la descripción, las observaciones y los criterios de aceptación.
+    </p>
+
+    <div class="tabla-contenedor">
+      <table class="tabla-historias">
+        <thead>
+          <tr>
+            <th>Número</th>
+            <th>Nombre de la historia</th>
+            <th>Usuario</th>
+            <th>Prioridad</th>
+            <th>Esfuerzo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- HU-001 -->
+          <tr class="fila-principal" tabindex="0" role="button" aria-expanded="false" onclick="toggleDetalle(this)" onkeydown="activarConTeclado(event, this)">
+            <td><span class="flecha">▶</span>HU-001</td>
+            <td><strong>Registrar productos</strong></td>
+            <td>Administrador</td>
+            <td><span class="badge prioridad-alta">Alta</span></td>
+            <td class="esfuerzo">5 puntos</td>
+          </tr>
+          <tr class="fila-detalle">
+            <td colspan="5"><div class="contenido-detalle">
+              <p><strong>Número de historia:</strong> HU-001 (prioridad 1).</p>
+              <p><strong>Nombre:</strong> Registrar productos.</p>
+              <p><strong>Usuario:</strong> Administrador de Gustitos.</p>
+              <p><strong>Puntos estimados de esfuerzo:</strong> 5.</p>
+              <p><strong>Descripción:</strong> Como administrador de Gustitos, quiero registrar nuevos productos con su nombre, categoría, descripción, fotografía, precio y cantidad inicial, para mantener organizada la información de los artículos que comercializa la microempresa.</p>
+              <p><strong>Observaciones:</strong> Los campos obligatorios deben validarse antes de guardar. La información registrada será utilizada para mostrar los productos en el catálogo.</p>
+              <p><strong>Criterios de aceptación:</strong></p>
+              <ul>
+                <li>El sistema debe permitir ingresar el nombre, categoría, descripción, precio y cantidad del producto.</li>
+                <li>El sistema debe permitir asociar una fotografía al producto.</li>
+                <li>El sistema debe validar que los campos obligatorios estén completos.</li>
+                <li>El sistema debe confirmar cuando el producto se haya registrado correctamente.</li>
+              </ul>
+            </div></td>
+          </tr>
+
+          <!-- HU-002 -->
+          <tr class="fila-principal" tabindex="0" role="button" aria-expanded="false" onclick="toggleDetalle(this)" onkeydown="activarConTeclado(event, this)">
+            <td><span class="flecha">▶</span>HU-002</td>
+            <td><strong>Actualizar productos e inventario</strong></td>
+            <td>Administrador</td>
+            <td><span class="badge prioridad-alta">Alta</span></td>
+            <td class="esfuerzo">5 puntos</td>
+          </tr>
+          <tr class="fila-detalle">
+            <td colspan="5"><div class="contenido-detalle">
+              <p><strong>Número de historia:</strong> HU-002 (prioridad 2).</p>
+              <p><strong>Nombre:</strong> Actualizar productos e inventario.</p>
+              <p><strong>Usuario:</strong> Administrador de Gustitos.</p>
+              <p><strong>Puntos estimados de esfuerzo:</strong> 5.</p>
+              <p><strong>Descripción:</strong> Como administrador, quiero modificar la información de los productos y actualizar sus cantidades disponibles, para mantener el catálogo y el inventario acordes con las existencias de la microempresa.</p>
+              <p><strong>Observaciones:</strong> La actualización debe reflejarse en la consulta del catálogo. Los movimientos de inventario deben corresponder a cambios confirmados.</p>
+              <p><strong>Criterios de aceptación:</strong></p>
+              <ul>
+                <li>El sistema debe permitir localizar un producto registrado.</li>
+                <li>El administrador debe poder modificar su descripción, fotografía, categoría y precio.</li>
+                <li>El sistema debe permitir actualizar la cantidad disponible.</li>
+                <li>El sistema debe impedir guardar cantidades negativas.</li>
+                <li>Los cambios deben mostrarse al consultar nuevamente el producto.</li>
+              </ul>
+            </div></td>
+          </tr>
+
+          <!-- HU-003 -->
+          <tr class="fila-principal" tabindex="0" role="button" aria-expanded="false" onclick="toggleDetalle(this)" onkeydown="activarConTeclado(event, this)">
+            <td><span class="flecha">▶</span>HU-003</td>
+            <td><strong>Consultar catálogo digital</strong></td>
+            <td>Cliente mayorista y final</td>
+            <td><span class="badge prioridad-alta">Alta</span></td>
+            <td class="esfuerzo">3 puntos</td>
+          </tr>
+          <tr class="fila-detalle">
+            <td colspan="5"><div class="contenido-detalle">
+              <p><strong>Número de historia:</strong> HU-003 (prioridad 3).</p>
+              <p><strong>Nombre:</strong> Consultar catálogo digital.</p>
+              <p><strong>Usuario:</strong> Cliente mayorista y cliente final.</p>
+              <p><strong>Puntos estimados de esfuerzo:</strong> 3.</p>
+              <p><strong>Descripción:</strong> Como cliente de Gustitos, quiero consultar un catálogo digital con los productos organizados por categorías, para conocer los artículos que ofrece la microempresa y encontrar opciones de compra.</p>
+              <p><strong>Observaciones:</strong> El catálogo debe presentar una organización visual clara y permitir consultar los productos desde computadores y dispositivos móviles.</p>
+              <p><strong>Criterios de aceptación:</strong></p>
+              <ul>
+                <li>El sistema debe mostrar los productos registrados para consulta.</li>
+                <li>Los productos deben visualizarse organizados por categorías.</li>
+                <li>Cada artículo debe mostrar al menos su nombre, fotografía y precio.</li>
+                <li>El catálogo debe permitir acceder al detalle de cada producto.</li>
+              </ul>
+            </div></td>
+          </tr>
+
+          <!-- HU-004 -->
+          <tr class="fila-principal" tabindex="0" role="button" aria-expanded="false" onclick="toggleDetalle(this)" onkeydown="activarConTeclado(event, this)">
+            <td><span class="flecha">▶</span>HU-004</td>
+            <td><strong>Buscar productos</strong></td>
+            <td>Cliente mayorista y final</td>
+            <td><span class="badge prioridad-media">Media</span></td>
+            <td class="esfuerzo">3 puntos</td>
+          </tr>
+          <tr class="fila-detalle">
+            <td colspan="5"><div class="contenido-detalle">
+              <p><strong>Número de historia:</strong> HU-004 (prioridad 4).</p>
+              <p><strong>Nombre:</strong> Buscar productos.</p>
+              <p><strong>Usuario:</strong> Cliente mayorista y cliente final.</p>
+              <p><strong>Puntos estimados de esfuerzo:</strong> 3.</p>
+              <p><strong>Descripción:</strong> Como cliente, quiero buscar artículos por su nombre o categoría, para encontrar rápidamente los productos que necesito sin tener que revisar todo el catálogo.</p>
+              <p><strong>Observaciones:</strong> La búsqueda debe utilizar la información registrada en el catálogo y mostrar un mensaje cuando no existan coincidencias.</p>
+              <p><strong>Criterios de aceptación:</strong></p>
+              <ul>
+                <li>El sistema debe ofrecer un campo para ingresar el nombre del producto.</li>
+                <li>El sistema debe permitir consultar productos por categoría.</li>
+                <li>Los resultados deben corresponder con el texto o categoría consultados.</li>
+                <li>Cuando no existan coincidencias, el sistema debe informar que no se encontraron productos.</li>
+              </ul>
+            </div></td>
+          </tr>
+
+          <!-- HU-005 -->
+          <tr class="fila-principal" tabindex="0" role="button" aria-expanded="false" onclick="toggleDetalle(this)" onkeydown="activarConTeclado(event, this)">
+            <td><span class="flecha">▶</span>HU-005</td>
+            <td><strong>Consultar detalles y disponibilidad</strong></td>
+            <td>Cliente mayorista y final</td>
+            <td><span class="badge prioridad-alta">Alta</span></td>
+            <td class="esfuerzo">3 puntos</td>
+          </tr>
+          <tr class="fila-detalle">
+            <td colspan="5"><div class="contenido-detalle">
+              <p><strong>Número de historia:</strong> HU-005 (prioridad 5).</p>
+              <p><strong>Nombre:</strong> Consultar detalles y disponibilidad.</p>
+              <p><strong>Usuario:</strong> Cliente mayorista y cliente final.</p>
+              <p><strong>Puntos estimados de esfuerzo:</strong> 3.</p>
+              <p><strong>Descripción:</strong> Como cliente, quiero consultar las características, el precio y las cantidades disponibles de cada artículo, para conocer la información del producto antes de decidir mi compra.</p>
+              <p><strong>Observaciones:</strong> La disponibilidad mostrada depende de que el administrador mantenga actualizado el inventario.</p>
+              <p><strong>Criterios de aceptación:</strong></p>
+              <ul>
+                <li>El sistema debe mostrar la descripción y fotografía del producto seleccionado.</li>
+                <li>El sistema debe mostrar el precio registrado.</li>
+                <li>El sistema debe indicar las unidades disponibles.</li>
+                <li>Cuando el producto no tenga existencias, debe indicarlo claramente.</li>
+              </ul>
+            </div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="nota">
+      Nota: las prioridades y los puntos de esfuerzo son estimaciones iniciales para la planificación académica del proyecto. Deben validarse con los responsables de Gustitos y el equipo de desarrollo.
+    </p>
+  </main>
+  
+</body>
+</html>
